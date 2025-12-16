@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио веб-разработчика | Итоговый проект</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Моё портфолио</h1>
+            <p>Веб-разработчик | JavaScript | HTML/CSS</p>
+            <nav>
+                <ul>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#projects">Проекты</a></li>
+                    <li><a href="#table">Таблица</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="container">
+            <h2>Обо мне</h2>
+            <div class="about-content">
+                <img src="assets/images/avatar.jpg" alt="Моё фото" class="avatar">
+                <div class="about-text">
+                    <p>Привет! Я веб-разработчик с опытом создания адаптивных и интерактивных сайтов.</p>
+                    <p>В этом проекте я демонстрирую навыки работы с HTML, CSS и JavaScript.</p>
+                    <button id="theme-toggle" class="btn">Переключить тему</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container">
+            <h2>Мои проекты</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="js">JavaScript</button>
+                <button class="filter-btn" data-filter="html">HTML/CSS</button>
+                <button class="filter-btn" data-filter="react">React</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="js">
+                    <img src="assets/images/project1.jpg" alt="Проект 1">
+                    <h3>Интерактивная галерея</h3>
+                    <p>Галерея с фильтрацией и анимациями на чистом JS.</p>
+                </div>
+                <div class="project-card" data-category="html">
+                    <img src="assets/images/project2.jpg" alt="Проект 2">
+                    <h3>Адаптивный лендинг</h3>
+                    <p>Лендинг с Flexbox и медиазапросами.</p>
+                </div>
+                <div class="project-card" data-category="react">
+                    <img src="assets/images/project3.jpg" alt="Проект 3">
+                    <h3>SPA на React</h3>
+                    <p>Одностраничное приложение с API-запросами.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="table" class="container">
+            <h2>Таблица проектов (интерактивная)</h2>
+            <div class="table-controls">
+                <button id="add-row" class="btn">Добавить строку</button>
+                <button id="highlight-latest" class="btn">Выделить последнюю</button>
+                <input type="text" id="search" placeholder="Поиск по названию...">
+            </div>
+            <table id="projects-table">
+                <thead>
+                    <tr>
+                        <th>№</th>
+                        <th>Название</th>
+                        <th>Технологии</th>
+                        <th>Статус</th>
+                        <th>Год</th>
+                        <th>Действия</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Данные заполняются через JS -->
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Связаться со мной</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Сообщение" rows="4" required></textarea>
+                <button type="submit" class="btn">Отправить</button>
+            </form>
+            <p id="form-message"></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Итоговый проект по практике №12. Все права защищены.</p>
+            <p>Ссылки: 
+                <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                <!--a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a-->
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
